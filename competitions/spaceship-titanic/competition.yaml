@@ -1,0 +1,53 @@
+slug: spaceship-titanic
+kaggle_slug: spaceship-titanic
+title: Spaceship Titanic
+status: open
+state: BASELINE
+competition_type: tabular
+metric: Classification accuracy (higher is better)
+launch: null
+deadline: null  # Rolling leaderboard.
+closing_window_days: null
+timing_verified_source: https://www.kaggle.com/c/spaceship-titanic
+timing_verified_at: '2026-12-03'
+timing_verified_ttl: 30d
+primary_artifact: submission
+submission_mode: file
+data_policy: kaggle
+autonomy_config: null
+last_updated: '2026-12-03'
+budget:
+  cycle: 7d
+  cycle_anchor: null
+  experiments:
+    max_per_cycle: null
+  compute:
+    max_gpu_hours_per_cycle: null
+  llm:
+    max_turns_per_research_task: 100
+    max_metered_cost_per_cycle_usd: 0
+  submissions:
+    require_verified_competition_limit: true
+    verified_daily_limit: null
+    verified_source: null
+    verified_at: null
+    verified_reset_boundary: null
+    verified_ttl: 30d
+    reserve_for_human: 0
+  failures:
+    max_retries_per_task: 3
+    pause_after_consecutive_failures: 3
+  progress:
+    review_after_no_gain_experiments: 5
+best:
+  cv_metric: accuracy
+  cv_score: 0.81192  # Historical HGB model; the M0 logistic regression replay scored 0.79144.
+  public_lb: 0.78676  # Historical logistic regression submission.
+  private_lb: null
+  submission_id: '52955657'
+current_blocker: Team quota and reset boundary need verification before a live submission.
+next_task: Compare the historical HGB pipeline against the verified M0 logistic regression replay.
+source_notes:
+  - rules.md
+  - https://github.com/amyteq/tt_pangu/issues/253
+  - docs/milestones/m9/final-review.md
