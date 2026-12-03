@@ -1,6 +1,7 @@
 slug: name-that-llm
 kaggle_slug: name-that-llm
 title: Name That LLM
+tracking_issue: 254
 status: open
 state: WAIT_HUMAN
 resume_state: ONBOARD
@@ -47,7 +48,7 @@ best:
   public_lb: null
   private_lb: null
   submission_id: null
-current_blocker: Maintainer entry is required for the official data. The final deadline, team quota and reset need reconciliation before submission.
+current_blocker: The maintainer must enter by 2027-01-06 23:59 UTC to access the official data. Before submitting, reconcile the final deadline and verify the team's daily quota and reset boundary.
 next_task: Verify entry, checksum the official files and freeze validation folds grouped by prompt_id.
 source_notes:
   - rules.md

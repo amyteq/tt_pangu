@@ -1,6 +1,7 @@
 slug: spaceship-titanic
 kaggle_slug: spaceship-titanic
 title: Spaceship Titanic
+tracking_issue: 253
 status: open
 state: BASELINE
 competition_type: tabular
